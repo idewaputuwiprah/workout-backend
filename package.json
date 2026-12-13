@@ -15,11 +15,11 @@
     "@neon/config": "^1.14.20",
     "@neon/env": "^2.1.23",
     "@neondatabase/serverless": "^1.2.2",
+    "@types/node": "^24.0.0",
     "drizzle-orm": "^0.45.4",
     "hono": "^5.0.1"
   },
   "devDependencies": {
-    "@types/node": "^24.0.0",
     "drizzle-kit": "^0.31.11",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
